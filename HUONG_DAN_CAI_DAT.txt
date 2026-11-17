@@ -1,0 +1,21 @@
+===================================================================
+   ⚡ HƯỚNG DẪN CÀI ĐẶT & SỬ DỤNG TIỆN ÍCH UIT AUTO ĐKHP PRO ⚡
+===================================================================
+
+1. GIẢI NÉN FILE ZIP:
+   - Giải nén file ZIP này vào một thư mục bất kỳ trên máy tính của bạn.
+
+2. CÀI ĐẶT VÀO TRÌNH DUYỆT (Chrome / Edge / Cốc Cốc / Brave):
+   - Bước 1: Mở trình duyệt, nhập vào thanh địa chỉ: chrome://extensions
+   - Bước 2: Nhìn lên góc trên cùng bên phải, BẬT công tắc "Chế độ dành cho nhà phát triển" (Developer mode).
+   - Bước 3: Nhìn sang góc trên cùng bên trái, bấm nút "Tải tiện ích đã giải nén" (Load unpacked).
+   - Bước 4: Chọn thư mục vừa giải nén (thư mục chứa file manifest.json).
+
+3. SỬ DỤNG:
+   - Truy cập vào trang web trường: https://dkhp.uit.edu.vn/app/reg
+   - Đăng nhập tài khoản sinh viên.
+   - Bạn sẽ thấy một nút màu tím "⚡ Auto ĐKHP" ở góc dưới cùng bên phải màn hình.
+   - Nhấn vào nút đó để mở bảng điều khiển, nhập mã lớp cần đăng ký và hẹn giờ mở cổng!
+
+Chúc bạn đăng ký học phần thành công!
+===================================================================

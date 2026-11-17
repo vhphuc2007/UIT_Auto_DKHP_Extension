@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "UIT Auto ĐKHP Pro (Cloudflare Turnstile)",
+  "version": "2.6.0",
+  "description": "Tiện ích Tự Động Đăng Ký Học Phần UIT - Cloudflare Turnstile",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://dkhp.uit.edu.vn/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ],
+  "host_permissions": [
+    "https://dkhpapi.uit.edu.vn/*"
+  ]
+}
